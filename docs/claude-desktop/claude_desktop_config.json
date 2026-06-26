@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "finagent": {
+      "command": "uvx",
+      "args": [
+        "--from",
+        "finagent-mcp",
+        "finagent"
+      ]
+    }
+  }
+}
