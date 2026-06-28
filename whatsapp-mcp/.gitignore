@@ -1,0 +1,13 @@
+node_modules/
+dist/
+*.log
+
+# Local runtime data (auth credentials, message DB, downloaded media).
+# NEVER commit these — the auth folder is a live login to your WhatsApp account.
+.whatsapp-mcp/
+auth/
+*.db
+*.db-wal
+*.db-shm
+media/
+.env
